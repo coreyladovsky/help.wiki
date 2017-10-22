@@ -22,6 +22,7 @@ id | integer | null false, primary key
 name | string | null false
 address | string | null false 
 phone_number | string | null false 
+profile_pic  | string | null false 
 website | string | optional 
 category | string | null false 
 stars | integer | optional
