@@ -1,8 +1,8 @@
 # landing page
-[[/images/Landing_page.png]]
+[[/images/LandingPage.png]]
 
 # Add Photos
-[[/images/AddPhotos.png]]
+[[/images/AddPhoto.png]]
 
 # Business Page Logged In
 [[/images/BusinessPageLoggedIn.png]]
